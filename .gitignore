@@ -1,0 +1,33 @@
+# C: objetos, bibliotecas e executáveis
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.dSYM/
+
+# Binários do port scanner
+c/port_scanner/src/port_scanner
+c/port_scanner/tests/port_scanner_asan
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Ambiente e editores
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+.DS_Store
