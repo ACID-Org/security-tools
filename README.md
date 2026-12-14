@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="ACID security-tools: ferramentas de segurança em C e Python" width="100%">
+  <img src="assets/banner.png" alt="ACID security-tools: ferramentas de segurança em C e Python" width="100%">
 </p>
 
 <p align="center">
