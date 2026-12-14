@@ -28,3 +28,21 @@ jobs:
 
       - name: Test
         run: make test
+
+  port-scanner-python:
+    name: Port Scanner (Python)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: python/port_scanner
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test
+        run: python -m unittest discover -s tests -v
