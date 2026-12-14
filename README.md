@@ -1,73 +1,41 @@
 # ACID Security Tools
 
-Uma coleção de pequenas ferramentas de segurança desenvolvidas pela comunidade
-ACID para aprendizado, experimentação e desenvolvimento prático em
-cibersegurança.
+Coleção de ferramentas de segurança desenvolvidas na **[ACID](https://github.com/ACID-Org)** (Assembleia de Cibersegurança e Inteligência Digital), iniciativa open source brasileira de estudo, pesquisa e desenvolvimento em cibersegurança.
 
-O repositório reúne ferramentas criadas durante os estudos de cibersegurança,
-programação e redes, com foco em compreender na prática como conceitos de
-segurança podem ser implementados.
-
-> **ACID — Assembleia de Cibersegurança e Inteligência Digital**
+O objetivo é entender na prática como conceitos de redes e segurança são implementados.
 
 ## Ferramentas
 
-### C
+| Ferramenta | Linguagem | Status | Descrição |
+|---|---|---|---|
+| [Port Scanner](c/port_scanner/) | C | Ativo | Scanner de portas TCP com validação de entrada, baseado em netcat |
+| [Port Scanner](python/port_scanner/) | Python | Em desenvolvimento | Versão com a biblioteca `socket` e varredura concorrente |
 
-#### Port Scanner
+## Estrutura
 
-Um simples scanner de portas TCP desenvolvido em C.
-
-- Linguagem: C
-- Categoria: Segurança de Redes
-- Protocolo: TCP
-
-[Ver o Port Scanner...](./c/port_scanner/)
-
-## Linguagens
-
-Linguagens utilizadas atualmente:
-
-- C
-- Python
-- Bash
-
-O repositório é aberto a ferramentas desenvolvidas em diferentes linguagens.
-O objetivo é aprender, experimentar e desenvolver projetos práticos
-relacionados à cibersegurança.
-
-## Estrutura do Repositório
-
-```
+```text
 security-tools/
 ├── c/
 │   └── port_scanner/
-│       ├── src/
-│       │   └── port_scanner.c
-│       ├── README.md
-│       └── .gitignore
-│
-├── python/
-│
-└── bash/
+│       ├── src/port_scanner.c
+│       ├── tests/test_port_scanner.sh
+│       ├── Makefile
+│       └── README.md
+└── python/
+    └── port_scanner/
+        └── README.md
 ```
-*( Novas ferramentas serão adicionadas conforme a coleção crescer. )*
 
-## Contribuindo
+## Uso ético
 
-Contribuições são bem-vindas.
+Estas ferramentas têm fins educacionais e de pesquisa. Use apenas em sistemas seus ou com autorização por escrito. A ACID não se responsabiliza pelo uso indevido.
 
-Se você deseja adicionar uma ferramenta, melhorar uma implementação existente
-ou sugerir uma ideia, consulte as diretrizes de contribuição do projeto.
+## Como contribuir
 
-Veja o [CONTRIBUTING.md](https://github.com/ACID-Org/acid/blob/main/CONTRIBUTING.md).
+Contribuições são bem-vindas. Antes de abrir um pull request, leia o [guia de contribuição da ACID](https://github.com/ACID-Org/acid/blob/main/CONTRIBUTING.md).
 
-## Aviso
+Para reportar uma vulnerabilidade, siga o [SECURITY.md](SECURITY.md).
 
-Estas ferramentas são desenvolvidas para fins educacionais e de pesquisa.
+## Licença
 
-Utilize ferramentas de segurança somente em sistemas que você possui ou para
-os quais tenha autorização explícita para realizar testes.
-
-A comunidade ACID não se responsabiliza pelo uso indevido das ferramentas
-disponibilizadas neste repositório.
+[MIT](LICENSE)
